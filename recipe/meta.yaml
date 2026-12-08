@@ -1,5 +1,5 @@
 {% set name = "dash-mantine-components" %}
-{% set version = "3.0.0" %}
+{% set version = "3.1.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/dash_mantine_components-{{ version }}.tar.gz
-  sha256: 5490e96485da55f50f568b4e11f95e2b5b9ccf8389653669b15c15e4ac98730f
+  sha256: 399461b56592b05ce56482dec7a20f01dd2ec219836b90d9ca3177df97be787e
 
 build:
   noarch: python
